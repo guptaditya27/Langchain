@@ -7,3 +7,10 @@ memory_profiler
 streamlit
 seaborn
 scikit-learn
+sentence_transformers
+langchian_openai
+langchain-text-splitters
+chromadb
+arxiv
+langchain-community
+langchain_huggingface
