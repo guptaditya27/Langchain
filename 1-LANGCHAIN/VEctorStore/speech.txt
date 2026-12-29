@@ -1,0 +1,19 @@
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines capable of performing tasks that normally require human intelligence. These tasks include learning, reasoning, problem-solving, decision-making, and understanding natural language.
+
+Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to learn patterns from data without being explicitly programmed for every task. Machine learning algorithms are widely used in recommendation systems, fraud detection, image classification, and predictive analytics.
+
+Deep Learning is a specialized branch of Machine Learning that uses artificial neural networks with multiple layers. These networks can learn complex patterns from large datasets. Deep learning is commonly applied in speech recognition, computer vision, natural language processing, and autonomous systems.
+
+Natural Language Processing (NLP) is a field of Artificial Intelligence that focuses on enabling computers to understand, interpret, and generate human language. NLP techniques include tokenization, stemming, lemmatization, sentiment analysis, named entity recognition, and text classification.
+
+Large Language Models (LLMs) are advanced AI models trained on large amounts of textual data. They can perform tasks such as text generation, summarization, translation, question answering, and code generation. Examples include GPT-based models and other transformer-based language models.
+
+LangChain is a framework designed to simplify the development of applications powered by Large Language Models. It provides components for document loading, text splitting, embeddings, vector stores, retrieval, and integration with external tools.
+
+Text Splitting is an important step in document processing. Large documents are divided into smaller chunks so they can be processed efficiently. RecursiveCharacterTextSplitter is commonly used because it attempts to preserve meaningful text boundaries while creating manageable chunks.
+
+Text Embeddings are numerical representations of text that capture semantic relationships between words, sentences, and documents. Embedding models convert text into high-dimensional vectors, allowing computers to compare text based on meaning rather than exact keyword matches.
+
+Vector Databases are specialized databases designed to store and search vector embeddings. They enable similarity searches by identifying vectors that are mathematically close to a given query vector. Popular examples include FAISS, Chroma, Pinecone, and Weaviate.
+
+Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with text generation. In a typical RAG pipeline, documents are loaded, split into chunks, converted into embeddings, and stored in a vector database. When a user asks a question, relevant document chunks are retrieved and provided to a language model to generate a context-aware response.

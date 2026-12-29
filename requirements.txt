@@ -14,3 +14,8 @@ chromadb
 arxiv
 langchain-community
 langchain_huggingface
+
+faiss-cpu
+faiss-gpu
+
+langchain_chroma
