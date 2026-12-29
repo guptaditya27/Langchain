@@ -8,7 +8,7 @@ streamlit
 seaborn
 scikit-learn
 sentence_transformers
-langchian_openai
+langchain_openai
 langchain-text-splitters
 chromadb
 arxiv
@@ -16,6 +16,6 @@ langchain-community
 langchain_huggingface
 
 faiss-cpu
-faiss-gpu
 
 langchain_chroma
+langchain-google-genai
